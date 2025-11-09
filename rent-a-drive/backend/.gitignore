@@ -1,0 +1,9 @@
+# File: /backend/.gitignore
+# Files and directories to ignore
+
+node_modules/
+.env
+uploads/*
+!uploads/.gitkeep
+*.log
+.DS_Store

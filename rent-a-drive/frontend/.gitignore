@@ -1,0 +1,9 @@
+# File: /frontend/.gitignore
+# Files and directories to ignore
+
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
